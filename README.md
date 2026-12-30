@@ -34,3 +34,5 @@ Good to know:
 Files it keeps: settings, email details and schedules in `%APPDATA%\Folder Atlas`; snapshots in `%LOCALAPPDATA%\Folder Atlas\Snapshots`.
 
 **Build:** run `build.cmd`. It uses the C# compiler built into Windows, so there is nothing to install. `tests` holds the checks.
+
+**License:** [MIT](LICENSE). Anyone can use, change and share it, as long as they keep the license notice.
