@@ -1,0 +1,5 @@
+# Built by build.cmd; published on the Releases page
+*.exe
+
+# Local backups of earlier versions
+00 Version */
