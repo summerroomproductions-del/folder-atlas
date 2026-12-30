@@ -2,6 +2,8 @@
 
 **Visual Disk Space Analyzer** for Windows.
 
+![The map: every file is a block, and bigger blocks use more space](screenshots/1-map-dark.png)
+
 Shows what is using space on a drive, finds duplicates, and keeps track of how folders grow.
 It never changes, moves, uploads or downloads your files. The only things it can delete are its own snapshots and schedules.
 
@@ -32,6 +34,30 @@ Good to know:
 - Email needs a server that accepts port 587 with encryption. Windows encrypts the saved password for your account.
 
 Files it keeps: settings, email details and schedules in `%APPDATA%\Folder Atlas`; snapshots in `%LOCALAPPDATA%\Folder Atlas\Snapshots`.
+
+## Screenshots
+
+These show made-up sample files.
+
+**Light mode**
+![The map in light mode](screenshots/2-map-light.png)
+
+**Pie chart**
+![A folder's contents as a pie chart](screenshots/3-pie.png)
+
+**Reports**
+![The largest files report](screenshots/4-reports.png)
+
+**Duplicates**
+![Three sets of duplicate files](screenshots/5-duplicates.png)
+
+**Snapshots**
+![A folder's size over ten weeks, and which folders grew](screenshots/6-snapshots.png)
+
+**Schedule**
+![A weekly scheduled report](screenshots/7-schedule.png)
+
+## Build and license
 
 **Build:** run `build.cmd`. It uses the C# compiler built into Windows, so there is nothing to install. `tests` holds the checks.
 
